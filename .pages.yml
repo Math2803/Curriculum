@@ -1,0 +1,331 @@
+# Configuração do painel. O GitHub Pages deve servir a pasta /docs.
+media:
+- name: imagens
+  label: Imagens
+  input: docs/Imagens
+  output: /Imagens
+  categories:
+  - image
+- name: documentos
+  label: Documentos públicos
+  input: docs/Documentos
+  output: /Documentos
+  categories:
+  - document
+content:
+- name: perfil
+  label: Perfil e contato
+  type: file
+  path: docs/dados/perfil.json
+  fields:
+  - name: nome
+    label: Nome
+    type: string
+    required: true
+  - name: completo
+    label: Nome completo
+    type: string
+    required: true
+  - name: area
+    label: Área de atuação
+    type: string
+    required: true
+  - name: descricao
+    label: Descrição
+    type: text
+    required: true
+  - name: local
+    label: Localização
+    type: string
+    required: true
+  - name: email
+    label: E-mail
+    type: string
+    required: true
+  - name: linkedin
+    label: LinkedIn
+    type: string
+    required: true
+    description: Endereço completo começando por https://
+  - name: github
+    label: GitHub
+    type: string
+    required: true
+    description: Endereço completo começando por https://
+  - name: convite
+    label: Título do rodapé
+    type: string
+  - name: mensagem
+    label: Mensagem de contato
+    type: text
+  - name: foto
+    label: Imagem principal
+    type: image
+    required: true
+    options:
+      media: imagens
+  - name: cv
+    label: Currículo público em PDF
+    type: file
+    required: true
+    options:
+      media: documentos
+    description: Apenas PDF autorizado para acesso público.
+- name: projetos
+  label: Projetos
+  type: file
+  path: docs/dados/projetos.json
+  fields:
+  - name: id
+    label: Identificador
+    type: string
+    required: true
+    description: 'Use um valor único e permanente, sem espaços ou acentos. Exemplo:
+      linha-piloto.'
+  - name: titulo
+    label: Título
+    type: string
+    required: true
+  - name: categoria
+    label: Categoria
+    type: string
+  - name: descricao
+    label: Descrição
+    type: text
+    required: true
+  - name: tecnologias
+    label: Tecnologias
+    type: string
+    list: true
+  - name: capa
+    label: Capa do projeto
+    type: image
+    required: true
+    options:
+      media: imagens
+  - name: legenda
+    label: Legenda da capa
+    type: string
+  - name: nome
+    label: Título na página individual
+    type: string
+    required: false
+  - name: chamada
+    label: Introdução
+    type: text
+  - name: pergunta
+    label: Pergunta central
+    type: string
+  - name: contexto
+    label: Contexto
+    type: text
+  - name: etapas
+    label: Etapas da solução
+    type: object
+    list: true
+    fields:
+    - name: nome
+      label: Nome
+      type: string
+      required: true
+    - name: descricao
+      label: Descrição
+      type: text
+      required: true
+  - name: entrega
+    label: Entrega ou resultado
+    type: text
+  - name: demonstracao
+    label: Exemplo interativo
+    type: select
+    options:
+      values:
+      - nenhum
+      - disponibilidade
+      - producao
+      - fluxo
+  - name: midia
+    label: Vídeo ou demonstração
+    type: string
+    description: Endereço completo começando por https://
+  - name: areas
+    label: Áreas relacionadas
+    type: string
+    description: Use o identificador de cada competência, por exemplo dados ou engenharia.
+    list: true
+  list: true
+- name: experiencias
+  label: Experiência profissional
+  type: file
+  path: docs/dados/experiencias.json
+  fields:
+  - name: cargo
+    label: Cargo
+    type: string
+    required: true
+  - name: empresa
+    label: Empresa
+    type: string
+    required: true
+  - name: sigla
+    label: Sigla
+    type: string
+    required: true
+  - name: periodo
+    label: Período
+    type: string
+    required: true
+    description: Mantenha a lista da experiência mais antiga para a mais recente.
+  - name: descricao
+    label: Descrição
+    type: text
+    required: true
+  - name: competencias
+    label: Competências
+    type: string
+    list: true
+  - name: resultado
+    label: Resultado comprovado
+    type: text
+  - name: previsao
+    label: Previsão de término
+    type: string
+  list: true
+- name: competencias
+  label: Competências
+  type: file
+  path: docs/dados/competencias.json
+  fields:
+  - name: id
+    label: Identificador
+    type: string
+    required: true
+    description: 'Use um valor único e permanente, sem espaços ou acentos. Exemplo:
+      linha-piloto.'
+  - name: titulo
+    label: Título
+    type: string
+    required: true
+  - name: icone
+    label: Ícone
+    type: select
+    required: true
+    options:
+      values:
+      - dados
+      - automacao
+      - codigo
+      - fluxo
+      - engenharia
+      - ia
+      - robotica
+      - gestao
+  - name: resumo
+    label: Resumo das tecnologias
+    type: string
+    list: true
+  - name: descricao
+    label: Descrição
+    type: text
+    required: true
+  - name: conhecimentos
+    label: Conhecimentos
+    type: object
+    list: true
+    fields:
+    - name: nome
+      label: Nome
+      type: string
+      required: true
+    - name: descricao
+      label: Descrição
+      type: text
+      required: true
+  list: true
+- name: formacoes
+  label: Formação acadêmica
+  type: file
+  path: docs/dados/formacoes.json
+  fields:
+  - name: tipo
+    label: Tipo
+    type: string
+  - name: curso
+    label: Curso
+    type: string
+    required: true
+  - name: instituicao
+    label: Instituição
+    type: string
+    required: true
+  - name: sigla
+    label: Sigla
+    type: string
+    required: true
+  - name: periodo
+    label: Período
+    type: string
+    required: true
+  - name: descricao
+    label: Descrição
+    type: text
+    required: true
+  list: true
+- name: pesquisa
+  label: TCC e pesquisa
+  type: file
+  path: docs/dados/pesquisa.json
+  fields:
+  - name: rotulo
+    label: Categoria acadêmica
+    type: string
+  - name: orientador
+    label: Orientação
+    type: string
+  - name: linkPublico
+    label: Link público do TCC
+    type: string
+    description: Endereço completo começando por https://
+  - name: projeto
+    label: Identificador do projeto
+    type: string
+    description: 'Use o identificador do projeto que representa o TCC. Exemplo: srs.'
+- name: atividades
+  label: Cursos e conquistas
+  type: file
+  path: docs/dados/atividades.json
+  fields:
+  - name: titulo
+    label: Título
+    type: string
+    required: true
+  - name: instituicao
+    label: Instituição
+    type: string
+    required: true
+  - name: tipo
+    label: Tipo
+    type: string
+  - name: categoria
+    label: Categoria
+    type: string
+  - name: ano
+    label: Ano
+    type: number
+  - name: horas
+    label: Carga horária
+    type: number
+  - name: descricao
+    label: Descrição
+    type: text
+    required: true
+  - name: destaque
+    label: Mostrar em destaque
+    type: boolean
+  - name: pdf
+    label: Comprovante público
+    type: file
+    options:
+      media: documentos
+    description: Apenas PDF autorizado para acesso público.
+  list: true
