@@ -4,7 +4,6 @@
     "instituicao": "WAGO Eletroeletrônicos",
     "tipo": "Treinamento técnico",
     "categoria": "Automação industrial",
-    "ano": null,
     "horas": 8,
     "descricao": "Conclusão com aprovação no treinamento de programação CODESYS V3.5.",
     "destaque": true,
@@ -16,7 +15,6 @@
     "tipo": "Apresentação científica",
     "categoria": "Ciência e tecnologia",
     "ano": 2018,
-    "horas": null,
     "descricao": "Trabalho de autoria própria apresentado na modalidade comunicação oral, durante a XXIII Ciência Viva, em 13 de novembro de 2018.",
     "destaque": true,
     "pdf": "/Documentos/Certificados/ciencia-viva.pdf"
@@ -86,5 +84,15 @@
     "descricao": "Empreendedorismo utilizando informática (6 h), abertura (3 h), nanotecnologia em alimentos (3 h) e sarau cultural (3 h).",
     "destaque": false,
     "pdf": "/Documentos/Certificados/semana-2017.pdf"
+  },
+  {
+    "titulo": "Curso de Inglês",
+    "instituicao": "We Like",
+    "tipo": "Curso",
+    "categoria": "Idiomas",
+    "ano": 2024,
+    "horas": 13.149,
+    "descricao": "Curso profissionalizante de inglês com 18 meses de duração, com alcance do nível B1.",
+    "destaque": false
   }
 ]
