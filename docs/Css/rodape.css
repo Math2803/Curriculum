@@ -1,0 +1,62 @@
+/* ================================================================
+   RODAPÉ — CONTATO
+   Fundo escuro para encerrar o portfólio, com o verde da identidade.
+   Todos os seletores são limitados a #contato para não alterar o site.
+   ============================================================== */
+#contato {
+    --rp-fundo: #111827;
+    --rp-texto: #f8fafc;
+    --rp-suave: #b8c4d3;
+    --rp-verde: #68d6b0;
+    --rp-botao: #007a55;
+    --rp-linha: #334155;
+    background: var(--rp-fundo);
+    color: var(--rp-texto);
+    margin-top: clamp(24px, 4vw, 56px);
+    /* A margem de rolagem já é definida em cabecalho.css. */
+    font-family: inherit;
+}
+#contato *, #contato *::before, #contato *::after { box-sizing: border-box; }
+#contato .rp-conteudo { padding-block: clamp(40px, 6vw, 78px) 20px; }
+#contato a { color: inherit; text-decoration: none; }
+#contato a:focus-visible { outline: 2px solid var(--rp-verde); outline-offset: 5px; border-radius: 4px; }
+#contato svg:not(.rp-ilustracao) { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+/* 1. Convite: duas colunas, com o texto maior que a ilustração. */
+#contato .rp-convite { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); align-items: center; gap: clamp(20px, 5vw, 78px); padding-bottom: clamp(32px, 5vw, 58px); }
+#contato .rp-rotulo { color: var(--rp-verde); margin: 0 0 12px; text-transform: uppercase; font-size: .78rem; font-weight: 600; letter-spacing: .13em; }
+#contato #Titulo_rodape { color: var(--rp-texto); font-size: clamp(2rem, 4.3vw, 3.8rem); line-height: 1.16; letter-spacing: -.035em; font-weight: 700; max-width: 680px; margin: 0; }
+#contato .rp-ponto { color: var(--rp-verde); }
+#contato .rp-descricao { color: var(--rp-suave); font-size: clamp(.95rem, 1.4vw, 1.1rem); line-height: 1.75; margin: 18px 0 25px; max-width: 640px; }
+#contato .rp-botao { display: inline-flex; align-items: center; gap: 14px; background: var(--rp-botao); color: #fff; padding: 13px 22px; border: 1px solid #239572; border-radius: 8px; font-weight: 600; font-size: .95rem; transition: background .2s ease, transform .2s ease; }
+#contato .rp-botao:hover { background: #006746; transform: translateY(-2px); }
+#contato .rp-ilustracao { width: min(100%, 310px); height: auto; display: block; justify-self: center; color: var(--rp-verde); }
+/* 2. Informações: uma divisória e links em formato de lista aberta. */
+#contato .rp-informacoes { border-top: 1px solid var(--rp-linha); display: grid; grid-template-columns: minmax(0,1.7fr) minmax(0,1fr); gap: clamp(20px, 5vw, 78px); padding-block: 30px; }
+#contato .rp-marca { display: inline-block; font-size: 2.2rem; font-weight: 800; letter-spacing: -.065em; line-height: 1; margin-bottom: 14px; }
+#contato .rp-nome { color: var(--rp-texto); font-size: 1.04rem; font-weight: 600; margin: 0 0 5px; }
+#contato .rp-formacao, #contato .rp-local { color: var(--rp-suave); font-size: .9rem; line-height: 1.6; margin: 0; }
+#contato .rp-local { display: flex; align-items: center; gap: 7px; margin-top: 12px; }
+#contato .rp-local svg { color: var(--rp-verde); width: 17px; height: 17px; }
+#contato .rp-links { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-width: 0; }
+#contato .rp-links h3 { color: var(--rp-texto); font-size: 1.05rem; margin: 0 0 4px; font-weight: 600; }
+#contato .rp-links a { display: inline-flex; align-items: center; gap: 10px; color: var(--rp-suave); font-size: .9rem; min-height: 28px; transition: color .2s ease; }
+#contato .rp-links a:hover, #contato .rp-topo:hover { color: var(--rp-verde); }
+#contato .rp-links svg { color: var(--rp-verde); }
+#contato .rp-seta { color: var(--rp-verde); font-size: .85rem; margin-left: 3px; }
+/* 3. Faixa final: copyright e retorno ao início. */
+#contato .rp-final { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; border-top: 1px solid var(--rp-linha); padding-top: 18px; }
+#contato .rp-final p { margin: 0; color: var(--rp-suave); font-size: .78rem; line-height: 1.6; }
+#contato .rp-topo { display: inline-flex; align-items: center; gap: 10px; color: var(--rp-suave); font-size: .8rem; }
+#contato .rp-topo svg { width: 36px; height: 36px; padding: 8px; color: var(--rp-verde); border: 1px solid var(--rp-linha); border-radius: 7px; }
+/* Texto exclusivamente para leitores de tela. */
+#contato .rp-sr { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* 4. Mobile: ilustração menor, conteúdo em uma coluna, alvos confortáveis. */
+@media (max-width: 680px) {
+    #contato .rp-convite, #contato .rp-informacoes { grid-template-columns: minmax(0,1fr); gap: 24px; }
+    #contato .rp-ilustracao { width: min(56%, 185px); justify-self: start; }
+    #contato .rp-links a { min-height: 38px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #contato a { transition: none !important; }
+    #contato .rp-botao:hover { transform: none; }
+}

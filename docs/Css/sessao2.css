@@ -1,0 +1,136 @@
+/* 1. BASE DAS DUAS SEÇÕES
+   As cores vêm do :root em cabecalho.css. O mesmo espaço dos dois lados
+   mantém os títulos alinhados. clamp escolhe entre 16 e 30px conforme a tela. */
+#sessao2, #sessao3, #sessao4 {
+    padding: clamp(28px, 4vw, 52px) clamp(16px, 3vw, 30px);
+}
+#sessao2 { background: var(--cor-fundo-secundario); }
+.Titulo_sessao {
+    margin: 0 0 30px;
+    font-size: clamp(1.45rem, 3vw, 1.875rem);
+    line-height: 1.3;
+    font-weight: 700;
+    color: var(--cor-titulo);
+}
+/* O traço é decorativo. Ele acompanha qualquer título com esta classe. */
+.Titulo_sessao::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 5px;
+    background: var(--cor-principal);
+    margin-top: 12px;
+}
+
+/* 2. GRADE
+   Cada coluna recebe uma fração igual do espaço disponível. A largura
+   antiga de 280px deixava uma faixa vazia à direita em telas grandes.
+   minmax(0, 1fr) permite encolher a coluna mesmo com textos compridos. */
+#Cartoes_s2 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(16px, 2vw, 25px);
+}
+@media (max-width: 1040px) {
+    #Cartoes_s2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+    #Cartoes_s2 { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* 3. CARTÃO
+   A proporção 7/5 equivale aos 280 por 200px originais. contain mostra
+   a captura inteira. O fundo escuro preenche eventuais faixas nas laterais. */
+.card-projeto {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 1px solid #d5dfdc;
+    border-radius: 12px;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+}
+.capa-projeto {
+    display: block;
+    width: 100%;
+    aspect-ratio: 7 / 5;
+    object-fit: contain;
+    background: #102131;
+}
+.card-conteudo {
+    display: flex;
+    flex: 1; /* Ocupa a altura que sobrar depois da capa. */
+    flex-direction: column;
+    padding: clamp(16px, 2vw, 24px);
+    gap: 14px;
+}
+.titulo-projeto {
+    margin: 0;
+    font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+    line-height: 1.3;
+}
+.descricao-projeto, .texto-resumo {
+    margin: 0;
+    line-height: 1.6;
+    color: var(--cor-texto);
+}
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap; /* Se as etiquetas não couberem, passam para outra linha. */
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.etiqueta {
+    padding: 5px 12px;
+    border-radius: 20px;
+    color: #075b45;
+    background: #e5f1eb;
+    font-size: .875rem;
+}
+
+/* 4. AÇÕES
+   A margem automática absorve o espaço livre acima do último item.
+   Mantém os controles alinhados mesmo com títulos de tamanhos diferentes. */
+.card-conteudo > :last-child { margin-top: auto; }
+.acao-projeto {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    align-self: flex-start;
+    min-height: 44px;
+    color: var(--cor-principal);
+    font-weight: 700;
+    list-style: none;
+    cursor: pointer;
+}
+.acao-projeto:hover, .acao-projeto:focus-visible { text-decoration: underline; }
+/* Só o resumo recebe o sinal +. A futura página usa uma seta no próprio link. */
+.resumo-projeto summary::-webkit-details-marker { display: none; }
+.resumo-projeto summary::after { content: "+"; font-size: 1.25em; }
+.resumo-projeto[open] summary::after { content: "−"; }
+.texto-resumo { border-top: 1px solid var(--cor-borda); padding-top: 12px; }
+
+/* Separamos os valores ilustrativos das informações reais da experiência. */
+.quadro-capa { margin: 0; background: #102131; }
+.legenda-capa { padding: 4px 16px 12px; color: #c2dfd7; font-size: .76rem; }
+
+/* O primeiro estudo ocupa a linha inteira quando há uma quantidade ímpar. */
+#Cartoes_s2 { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.categoria-projeto { margin:0;color:var(--cor-principal);font-size:.78rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase }
+.card-projeto { border-radius:18px;box-shadow:0 7px 25px #0f352109 }
+.card-projeto:hover { border-color:#63b59d }
+.quadro-capa { display:grid;place-items:center;align-content:center; }
+.quadro-capa img { max-height:320px; }
+.card-conteudo { padding:clamp(20px,3vw,38px); }
+@media(min-width:860px) {
+ #Cartoes_s2.destaque .card-projeto:first-child { grid-column:1/-1; display:grid;grid-template-columns:1fr 1fr; }
+ #Cartoes_s2.destaque .card-projeto:first-child h3 { font-size:clamp(28px,3vw,40px) }
+ #Cartoes_s2.destaque .card-projeto:first-child .card-conteudo { justify-content:center; }
+ #Cartoes_s2.destaque .card-projeto:first-child .acao-projeto { margin-top:4px; }
+}
+@media(max-width:700px) { #Cartoes_s2 { grid-template-columns:minmax(0,1fr) } }
+
+.quadro-capa{grid-template-columns:minmax(0,1fr)}
+#Cartoes_s2 .card-projeto{min-width:0}

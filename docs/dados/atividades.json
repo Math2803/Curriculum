@@ -1,0 +1,90 @@
+[
+  {
+    "titulo": "Treinamento de Programação — CODESYS V3.5",
+    "instituicao": "WAGO Eletroeletrônicos",
+    "tipo": "Treinamento técnico",
+    "categoria": "Automação industrial",
+    "ano": null,
+    "horas": 8,
+    "descricao": "Conclusão com aprovação no treinamento de programação CODESYS V3.5.",
+    "destaque": true,
+    "pdf": "/Documentos/Certificados/wago-codesys.pdf"
+  },
+  {
+    "titulo": "Energia do futuro: soluções inteligentes!",
+    "instituicao": "UFU · Instituto de Física",
+    "tipo": "Apresentação científica",
+    "categoria": "Ciência e tecnologia",
+    "ano": 2018,
+    "horas": null,
+    "descricao": "Trabalho de autoria própria apresentado na modalidade comunicação oral, durante a XXIII Ciência Viva, em 13 de novembro de 2018.",
+    "destaque": true,
+    "pdf": "/Documentos/Certificados/ciencia-viva.pdf"
+  },
+  {
+    "titulo": "Inteligência Emocional",
+    "instituicao": "Perfil Consultoria Júnior",
+    "tipo": "Treinamento",
+    "categoria": "Desenvolvimento pessoal",
+    "ano": 2024,
+    "horas": 1,
+    "descricao": "Treinamento realizado em 9 de maio de 2024.",
+    "destaque": false,
+    "pdf": "/Documentos/Certificados/inteligencia-emocional.pdf"
+  },
+  {
+    "titulo": "Oratória",
+    "instituicao": "Perfil Consultoria Júnior",
+    "tipo": "Treinamento",
+    "categoria": "Comunicação",
+    "ano": 2024,
+    "horas": 2,
+    "descricao": "Treinamento realizado em 30 de abril de 2024.",
+    "destaque": false,
+    "pdf": "/Documentos/Certificados/oratoria.pdf"
+  },
+  {
+    "titulo": "English around us: culture and diversity",
+    "instituicao": "UFU · Instituto de Letras e Linguística",
+    "tipo": "Minicurso",
+    "categoria": "Idiomas",
+    "ano": 2022,
+    "horas": 24,
+    "descricao": "Minicurso de inglês realizado de 25 de junho a 30 de julho de 2022.",
+    "destaque": false,
+    "pdf": "/Documentos/Certificados/ingles.pdf"
+  },
+  {
+    "titulo": "Como desenvolver a liderança ainda na graduação?",
+    "instituicao": "UFU · Faculdade de Gestão e Negócios",
+    "tipo": "Evento de extensão",
+    "categoria": "Liderança",
+    "ano": 2021,
+    "horas": 2,
+    "descricao": "Participação em atividade sobre liderança, de 23 a 24 de agosto de 2021.",
+    "destaque": false,
+    "pdf": "/Documentos/Certificados/lideranca.pdf"
+  },
+  {
+    "titulo": "XI Semana Multidisciplinar",
+    "instituicao": "IFTM · Campus Uberlândia",
+    "tipo": "Evento acadêmico",
+    "categoria": "Ciência e tecnologia",
+    "ano": 2018,
+    "horas": 12,
+    "descricao": "Cine Debate (3 h), Programação Competitiva (6 h) e Programação gráfica para Arduino (3 h).",
+    "destaque": false,
+    "pdf": "/Documentos/Certificados/semana-2018.pdf"
+  },
+  {
+    "titulo": "X Semana Multidisciplinar",
+    "instituicao": "IFTM · Campus Uberlândia",
+    "tipo": "Evento acadêmico",
+    "categoria": "Ciência e tecnologia",
+    "ano": 2017,
+    "horas": 15,
+    "descricao": "Empreendedorismo utilizando informática (6 h), abertura (3 h), nanotecnologia em alimentos (3 h) e sarau cultural (3 h).",
+    "destaque": false,
+    "pdf": "/Documentos/Certificados/semana-2017.pdf"
+  }
+]

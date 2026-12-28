@@ -1,0 +1,115 @@
+[
+  {
+    "titulo": "Simulador SRS",
+    "descricao": "Simula falhas e reparos para comparar cenários de confiabilidade industrial.",
+    "tecnologias": [
+      "Python",
+      "Streamlit",
+      "Plotly"
+    ],
+    "nome": "Smart Reliability Simulator",
+    "categoria": "TCC na UFU",
+    "chamada": "Desenvolvi o SRS para comparar estratégias de manutenção a partir do histórico de falhas e reparos.",
+    "pergunta": "Evitar falhas ou reparar mais rápido?",
+    "contexto": "Duas máquinas podem ficar paradas pelo mesmo tempo por motivos diferentes. Uma falha muitas vezes. A outra demora a voltar à operação. O SRS permite testar ações para cada caso.",
+    "etapas": [
+      {
+        "nome": "Histórico",
+        "descricao": "Organizo os registros por máquina e calculo indicadores de disponibilidade, frequência de falhas e duração dos reparos."
+      },
+      {
+        "nome": "Simulação",
+        "descricao": "Uso simulações de Monte Carlo para estimar uma faixa de resultados em até 90 dias. Quanto maior a incerteza, mais ampla pode ser essa faixa."
+      },
+      {
+        "nome": "Decisão",
+        "descricao": "Comparo cenários com as metas de produção. Uma mudança de processo ou manutenção fora do histórico pode alterar os resultados."
+      }
+    ],
+    "legenda": "Interface ilustrativa com dados fictícios",
+    "entrega": "Simulação de indicadores e comparação de metas em horizontes de até 90 dias.",
+    "areas": [
+      "desenvolvimento",
+      "engenharia",
+      "ia-simulacao"
+    ],
+    "demonstracao": "disponibilidade",
+    "capa": "/Imagens/simulador-srs.png",
+    "midia": "",
+    "id": "srs"
+  },
+  {
+    "titulo": "Dashboard de Produção",
+    "descricao": "Reúne indicadores de produção e eficiência para comparar turnos e identificar perdas.",
+    "tecnologias": [
+      "Power BI",
+      "SQL",
+      "Excel"
+    ],
+    "nome": "Dashboard de Produção",
+    "categoria": "Análise industrial",
+    "chamada": "Desenvolvi painéis para comparar o desempenho de máquinas e turnos e investigar onde ocorrem as perdas de produção.",
+    "pergunta": "O que explica a queda de produção?",
+    "contexto": "Um turno pode produzir menos porque teve mais paradas ou porque fabricou um produto com velocidade nominal menor. A comparação precisa considerar o que cada máquina estava produzindo.",
+    "etapas": [
+      {
+        "nome": "Preparar os dados",
+        "descricao": "Cruzei registros de produção e paradas por máquina, turno e produto para manter o contexto de cada período."
+      },
+      {
+        "nome": "Calcular a referência",
+        "descricao": "Considerei a velocidade nominal de cada produto durante o respectivo intervalo de produção."
+      },
+      {
+        "nome": "Investigar perdas",
+        "descricao": "Separei disponibilidade, desempenho e qualidade para orientar a análise das diferenças entre turnos."
+      }
+    ],
+    "legenda": "Interface ilustrativa com dados fictícios",
+    "entrega": "Análise por máquina, produto e turno em um único painel.",
+    "areas": [
+      "dados"
+    ],
+    "demonstracao": "producao",
+    "capa": "/Imagens/dashboard.png",
+    "midia": "",
+    "id": "dashboard"
+  },
+  {
+    "titulo": "Aplicativo MTM",
+    "descricao": "Organiza registros por área e máquina e gera documentos padronizados em Excel.",
+    "tecnologias": [
+      "Power Apps",
+      "Power Automate",
+      "SharePoint"
+    ],
+    "nome": "Aplicativo MTM",
+    "categoria": "Automação de rotinas",
+    "chamada": "Criei um aplicativo para cadastrar registros por área e máquina e gerar documentos em Excel com descrição e imagem.",
+    "pergunta": "Como padronizar os documentos?",
+    "contexto": "O desafio era fazer com que as informações cadastradas pela equipe chegassem ao modelo de Excel no formato esperado, sem repetir a digitação.",
+    "etapas": [
+      {
+        "nome": "Cadastrar",
+        "descricao": "No Power Apps, a escolha da área orienta a seleção da máquina. O usuário informa o processo, o título e a descrição."
+      },
+      {
+        "nome": "Conferir",
+        "descricao": "O aplicativo permite revisar o registro e visualizar a imagem vinculada antes de solicitar o arquivo."
+      },
+      {
+        "nome": "Gerar o Excel",
+        "descricao": "O Power Automate reúne os dados e a imagem do SharePoint, preenche o modelo e devolve o documento para download."
+      }
+    ],
+    "legenda": "Interface ilustrativa com dados fictícios",
+    "entrega": "Geração de documentos padronizados com descrição e imagem.",
+    "areas": [
+      "power-platform"
+    ],
+    "demonstracao": "fluxo",
+    "capa": "/Imagens/mtm.png",
+    "midia": "",
+    "id": "mtm"
+  }
+]

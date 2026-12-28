@@ -1,0 +1,220 @@
+/* Arquivos locais da Poppins. A licença acompanha a fonte em Fontes/OFL.txt. */
+@font-face { font-family: Poppins; src: url("../Fontes/Poppins_400Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Poppins; src: url("../Fontes/Poppins_700Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+/* 1. CONFIGURAÇÕES COMPARTILHADAS
+   Cada nome iniciado por -- guarda um valor. Mudar --cor-principal aqui
+   altera todos os pontos que usam var(--cor-principal) nos dois arquivos. */
+:root {
+    --cor-principal: #007a55;
+    --cor-hover: #005c40;
+    --cor-fundo: #fff;
+    --cor-fundo-secundario: #f0fdf7;
+    --cor-titulo: #101828;
+    --cor-texto: #475467;
+    --cor-borda: #e5e7eb;
+    --altura-menu: 75px;
+}
+
+/* A largura inclui bordas e espaçamento interno. Assim, uma caixa com 100%
+   de largura continua cabendo mesmo quando recebe padding. */
+*, *::before, *::after { 
+    box-sizing: border-box; 
+}
+
+[hidden] { 
+    display: none !important; 
+}
+
+/* Deixa espaço para o título da seção não ficar escondido atrás do menu. */
+html { 
+    scroll-padding-top: calc(var(--altura-menu) + 16px); 
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    color: var(--cor-titulo);
+    background: var(--cor-fundo);
+}
+
+a { 
+    color: inherit; 
+    text-decoration: none; 
+}
+
+button { 
+    font: inherit; 
+    color: inherit; 
+    cursor: pointer; 
+}
+
+/* O conteúdo ocupa 90% da tela até atingir 1440px. As margens automáticas
+   dividem o espaço restante igualmente nos dois lados. */
+.limite { 
+    width: min(90%, 1440px); 
+    margin-inline: auto; 
+}
+
+/* A borda indica onde o teclado está. Não é preciso usar o mouse para navegar. */
+:focus-visible { 
+    outline: 3px solid var(--cor-principal); 
+    outline-offset: 5px; 
+}
+
+.atalho {
+    position: fixed;
+    top: 12px;
+    left: 5%;
+    z-index: 20;
+    background: white;
+    padding: 12px;
+    transform: translateY(-160%);
+}
+.atalho:focus { transform: none; }
+
+/* 2. CABEÇALHO
+   sticky acompanha a rolagem e mantém a altura reservada no início.
+   z-index deixa o cabeçalho acima da ilustração e das próximas seções. */
+#cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255,255,255,.95);
+}
+@supports (backdrop-filter: blur(12px)) or (-webkit-backdrop-filter: blur(12px)) {
+    /* Só aumentamos a transparência se o navegador puder desfocar o fundo. */
+    #cabecalho {
+        background: rgba(255,255,255,.88);
+        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(12px);
+    }
+}
+.barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: var(--altura-menu);
+    border-bottom: 1px solid var(--cor-borda);
+}
+#Titulo { 
+    font-size: 36px; font-weight: 800; 
+    letter-spacing: -2px; 
+    line-height: 1; 
+}
+
+.ponto { 
+    color: var(--cor-principal); 
+}
+
+#Titulo .ponto { 
+    font-size: 46px; 
+}
+
+/* 3. LINKS
+   O traço é desenhado pelo próprio CSS. scaleX(0) recolhe sua largura
+   e scaleX(1) abre o traço quando o mouse ou o teclado chegam ao link. */
+#menu {
+    display: flex;
+    align-items: center;
+    gap: clamp(18px, 2.4vw, 35px);
+}
+#menu a { 
+    position: relative; 
+    padding: 10px 0; 
+    font-weight: 500; 
+}
+
+#menu a::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--cor-principal);
+    transform: scaleX(0);
+    transform-origin: left;
+}
+#menu a:hover::after, #menu a:focus-visible::after { 
+    transform: scaleX(1); 
+}
+
+/* 4. MENU COMPACTO
+   O JavaScript controla o atributo hidden. A seta também segue o estado
+   anunciado por aria-expanded para que texto e aparência coincidam. */
+#abrir-menu {
+    min-height: 44px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: white;
+    border: 1px solid var(--cor-borda);
+    font-weight: 600;
+}
+#abrir-menu span {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    margin: 0 3px 3px 9px;
+    border: solid var(--cor-principal);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+#abrir-menu[aria-expanded="true"] span { transform: translateY(4px) rotate(225deg); }
+
+/* Use o mesmo limite de 1000px no arquivo navegacao.js. */
+@media (max-width: 1000px) {
+    :root { --altura-menu: 66px; }
+    #Titulo { font-size: 31px; }
+    .barra { flex-wrap: wrap; }
+    #menu { width: 100%; flex-wrap: wrap; gap: 4px 18px; }
+    /* Com JavaScript o menu abre por cima da página. Em celulares deitados
+       ele ganha sua própria barra de rolagem para manter todos os itens acessíveis. */
+    #abrir-menu:not([hidden]) + #menu {
+        position: absolute;
+        top: 100%;
+        left: 5%;
+        padding: 12px 20px;
+        width: 90%;
+        display: grid;
+        gap: 0;
+        max-height: calc(100vh - var(--altura-menu) - 12px);
+        max-height: calc(100dvh - var(--altura-menu) - 12px);
+        overflow-y: auto;
+        background: white;
+        border: 1px solid var(--cor-borda);
+        border-radius: 0 0 14px 14px;
+        box-shadow: 0 12px 24px rgb(16 24 40 / 10%);
+    }
+    #menu a { 
+        min-height: 44px; 
+    }
+}
+
+/* A página permanece estática quando a pessoa prefere menos movimento.
+   Só a barra interna se anima. O cabeçalho continua preso ao topo. */
+@media (prefers-reduced-motion: no-preference) {
+    html { 
+        scroll-behavior: smooth; 
+    }
+
+    #menu a::after { 
+        transition: transform .22s ease; 
+    }
+    .barra { 
+        animation: entrada-menu .45s ease backwards; 
+    }
+}
+@keyframes entrada-menu {
+    from { 
+        opacity: 0; transform: translateY(-8px); 
+    }
+    to { 
+        opacity: 1; transform: translateY(0); 
+    }
+}
+
+/* O menu destaca a seção em leitura. O script só altera aria-current,
+   mantendo as cores e o traço sob responsabilidade do CSS. */
+#menu a[aria-current="location"] { color: var(--cor-principal); }
+#menu a[aria-current="location"]::after { transform: scaleX(1); }

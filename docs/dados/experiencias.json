@@ -1,0 +1,47 @@
+[
+  {
+    "cargo": "Estagiário em Desenvolvimento Back-end",
+    "empresa": "Softleader",
+    "sigla": "SL",
+    "periodo": "Jun 2019 – Jul 2019",
+    "descricao": "Desenvolvi e mantive aplicações web integradas a bancos de dados durante um estágio de 120 horas.",
+    "competencias": [
+      "Angular",
+      "TypeScript",
+      "SQL",
+      "C#"
+    ],
+    "resultado": "",
+    "previsao": ""
+  },
+  {
+    "cargo": "Coordenador de Projetos",
+    "empresa": "Conselt",
+    "sigla": "CO",
+    "periodo": "Set 2023 – Dez 2024",
+    "descricao": "Coordenei equipes de desenvolvimento de sites e aplicativos. Organizei o planejamento e acompanhei as entregas com Scrum e Kanban.",
+    "competencias": [
+      "Scrum",
+      "Kanban",
+      "Gestão de projetos"
+    ],
+    "resultado": "",
+    "previsao": ""
+  },
+  {
+    "cargo": "Estagiário de Produção",
+    "empresa": "British American Tobacco",
+    "sigla": "BAT",
+    "periodo": "Mar 2025 – Atual",
+    "previsao": "Março de 2027",
+    "descricao": "Analiso paradas de máquinas e indicadores de desempenho na produção de filtros. Desenvolvo painéis em Power BI para comparar o desempenho por máquina e turno.",
+    "resultado": "Desenvolvi um aplicativo que reúne descrições e imagens por máquina e gera documentos padronizados em Excel.",
+    "competencias": [
+      "Power BI",
+      "Python",
+      "SQL",
+      "Power Apps",
+      "Power Automate"
+    ]
+  }
+]

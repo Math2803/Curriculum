@@ -1,0 +1,281 @@
+<!doctype html>
+<!-- O idioma ajuda leitores de tela a pronunciar o conteúdo em português. -->
+<html lang="pt-BR">
+<head>
+    <!-- UTF-8 preserva os acentos. O viewport faz o celular usar sua largura real. -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Matheus Vinícius | Engenharia de Controle e Automação</title>
+    <meta name="description" content="Matheus Vinícius Martins Cunha — Analiso paradas de máquinas e automatizo rotinas industriais com Python, Power BI e Power Platform.">
+    <meta name="theme-color" content="#007a55">
+
+    <!-- Fonte e ícone locais. O navegador não precisa consultar o Google. -->
+    <link rel="icon" href="Imagens/mv.svg" type="image/svg+xml">
+    <link rel="preload" href="Fontes/Poppins_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+
+    <!-- A ordem é importante. O primeiro arquivo define cores usadas pelo segundo.
+         Respeite maiúsculas e minúsculas ao mover arquivos para o GitHub Pages. -->
+    <link rel="stylesheet" href="Css/cabecalho.css">
+    <link rel="stylesheet" href="Css/sessao1.css">
+    <link rel="stylesheet" href="Css/sessao2.css">
+    <link rel="stylesheet" href="Css/sessao3.css">
+    <link rel="stylesheet" href="Css/sessao4.css">
+    <link rel="stylesheet" href="Css/sessao5.css">
+    <link rel="stylesheet" href="Css/sessao6.css">
+    <link rel="stylesheet" href="Css/rodape.css">
+
+    <!-- defer permite baixar o código agora e executá-lo depois que o HTML estiver pronto. -->
+    <!-- O carregador busca os dados da mesma pasta que o site. -->
+    <script src="Js/conteudo.js" defer></script>
+</head>
+<body id="inicio">
+    <!-- Este atalho aparece quando o visitante usa Tab para navegar pelo teclado. -->
+    <a class="atalho" href="#sessao1">Pular para a apresentação</a>
+
+    <header id="cabecalho">
+        <!-- A classe limite dá ao cabeçalho e à apresentação as mesmas margens. -->
+        <div class="limite barra">
+            <a id="Titulo" href="#inicio" aria-label="Matheus Vinícius, início">MV<span class="ponto">.</span></a>
+
+            <!-- O JavaScript mostra este controle em telas pequenas. Sem JavaScript,
+                 o menu continua acessível e os links ocupam mais de uma linha. -->
+            <button id="abrir-menu" type="button" aria-controls="menu" aria-expanded="false" hidden>
+                Menu <span aria-hidden="true"></span>
+            </button>
+
+            <!-- O # antes de um id leva o visitante até aquele trecho da página.
+                 Mantenha data-secao igual ao id, sem o #. navegacao.js usa esse valor.
+                 Os itens sem seção própria continuam abrindo o PDF ou o e-mail. -->
+            <nav id="menu" aria-label="Navegação principal">
+                <a data-secao="sessao2" href="#sessao2">Projetos</a>
+                <a data-secao="sessao3" href="#sessao3">Experiência</a>
+                <a data-secao="sessao4" href="#sessao4">Competências</a>
+                <a data-secao="sessao5" href="#sessao5">Formação</a>
+                <a data-secao="sessao6" href="#sessao6">Cursos e conquistas</a>
+                <a data-secao="contato" href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <p class="limite" role="status" id="aviso" hidden></p>
+        <!-- A primeira seção contém texto à esquerda e ilustração à direita.
+             No celular, o CSS coloca a ilustração abaixo dos links. -->
+        <section id="sessao1" class="limite" aria-labelledby="nome" tabindex="-1">
+            <div id="Div_s1">
+                <p class="formacao">Engenharia de Controle e Automação</p>
+                <!-- h1 é o título principal. O ponto verde é apenas decorativo. -->
+                <h1 id="nome">Matheus Vinícius<span class="ponto" aria-hidden="true">.</span></h1>
+                <p class="Texto_destaque">Analiso paradas de máquinas e automatizo rotinas industriais com Python, Power BI e Power Platform.</p>
+
+                <!-- São links com aparência de botão. O primeiro navega e o segundo
+                     usa download para sugerir ao navegador que salve o PDF local. -->
+                <div id="Btn_mais">
+                    <a class="botao principal" data-secao="sessao2" href="#sessao2">
+                        Ver projetos
+                        <!-- O desenho é uma seta. O CSS muda sua direção quando o destino é local. -->
+                        <svg class="seta" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 3v18m-7-7 7 7 7-7"/>
+                        </svg>
+                    </a>
+                    <a class="botao secundario" href="Documentos/curriculo.pdf" download="Curriculo.pdf">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2v14m-5-5 5 5 5-5M3 16v5h18v-5"/>
+                        </svg>
+                        Baixar currículo
+                    </a>
+                </div>
+
+                <!-- Cada link tem um nome acessível. Os números dentro dos SVGs são
+                     coordenadas dos desenhos. Para mudar o destino, edite só o href. -->
+                <div id="Redes">
+                    <!-- LinkedIn usa %C3%AD para representar o í acentuado no endereço. -->
+                    <a href="https://www.linkedin.com/in/matheus-vin%C3%ADcius-452988183/" aria-label="LinkedIn" title="LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M2 1h20q1 0 1 1v20q0 1-1 1H2q-1 0-1-1V2q0-1 1-1ZM4 9v11h3V9Zm1.5-5a1.8 1.8 0 1 0 .01 3.6A1.8 1.8 0 0 0 5.5 4ZM10 9v11h3v-6q0-2.5 2.1-2.5 1.9 0 1.9 2.5v6h3v-6.7q0-4.6-3.9-4.6A3.6 3.6 0 0 0 13 10.3V9Z"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/math2803" aria-label="GitHub" title="GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 .8A11.4 11.4 0 0 0 8.4 23c.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.7 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17 4.7 18 5 18 5c.7 1.6.3 2.8.2 3.1.8.8 1.2 1.9 1.2 3.2 0 4.4-2.8 5.4-5.4 5.7.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6A11.4 11.4 0 0 0 12 .8Z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:matheus.matheuscunha2@outlook.com" aria-label="Enviar e-mail" title="Enviar e-mail">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M1 5q0-1 2-1h18q2 0 2 1L12 13ZM1 7l7 5-7 6Zm22 0v11l-7-6ZM2 20l7.5-7 2.5 2 2.5-2 7.5 7Z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- alt vazio evita que o leitor de tela anuncie uma imagem decorativa.
+                 As dimensões reservam o espaço correto antes de terminar o download. -->
+            <div id="Imagem_s1">
+                <img src="Imagens/Garra.png" alt="" width="1448" height="1086" fetchpriority="high">
+            </div>
+        </section>
+
+        <!-- 2. PROJETOS
+             Menu e botão principal apontam para #sessao2. Edite os projetos no painel. O arquivo Css/sessao2.css define a grade e os cartões.
+             A classe limite conserva o alinhamento com a apresentação. -->
+        <section id="sessao2" class="limite" aria-labelledby="Titulo_s2">
+            <h2 id="Titulo_s2" class="Titulo_sessao">Projetos em destaque</h2>
+            <!-- O JavaScript coloca aqui um artigo para cada projeto cadastrado. -->
+            <div id="Cartoes_s2"></div>
+            <noscript>Ative o JavaScript para abrir os estudos de caso.</noscript>
+        </section>
+
+        <!-- 3. EXPERIÊNCIA
+             Este id também aparece no link do cabeçalho. Os dados ficam em
+             dados/experiencias.json. Use Css/sessao3.css para mudar a aparência. -->
+        <section id="sessao3" class="limite" aria-labelledby="Titulo_s3">
+            <h2 id="Titulo_s3" class="Titulo_sessao">Experiência profissional</h2>
+
+            <!-- Inicialmente ocultamos as setas. O script as exibe depois de
+                 criar as datas. aria-controls indica qual cartão elas atualizam. -->
+            <div class="navegacao-s3" hidden>
+                <button type="button" id="Anterior_s3" aria-label="Experiência anterior"
+                        aria-controls="Experiencia_s3">&#10094;</button>
+                <div id="Timeline_s3" role="group" aria-label="Escolha uma experiência"></div>
+                <button type="button" id="Proximo_s3" aria-label="Próxima experiência"
+                        aria-controls="Experiencia_s3">&#10095;</button>
+            </div>
+
+            <!-- O cartão permanece no mesmo lugar. O script troca somente o conteúdo. -->
+            <article id="Experiencia_s3" hidden></article>
+            <!-- role=status anuncia a nova posição a quem usa leitor de tela. -->
+            <p id="Contador_s3" role="status" aria-atomic="true"></p>
+            <noscript><a href="Documentos/curriculo.pdf">Consultar experiência no currículo (PDF)</a></noscript>
+        </section>
+
+        <!-- 4. COMPETÊNCIAS
+             As categorias e suas descrições são cadastradas em dados/competencias.json.
+             Css/sessao4.css controla apenas a aparência desta seção.
+             O menu aponta para #sessao4 e a classe limite mantém as margens do site. -->
+        <section id="sessao4" class="limite" aria-labelledby="Titulo_s4" tabindex="-1">
+            <h2 id="Titulo_s4" class="Titulo_sessao">Competências</h2>
+            <p class="s4-introducao">Conhecimentos e tecnologias que utilizo para conectar engenharia, dados e soluções industriais.</p>
+
+            <!-- O script cria os botões à esquerda e atualiza o painel à direita.
+                 hidden evita exibir uma estrutura vazia quando o JavaScript está desativado. -->
+            <div class="s4-layout" id="Layout_s4" hidden>
+                <div class="s4-categorias">
+                    <p class="s4-rotulo" id="Rotulo_s4">Explore por área</p>
+                    <div id="Cartoes_s4" role="group" aria-labelledby="Rotulo_s4"></div>
+                </div>
+                <div class="s4-painel" id="Detalhes_s4" role="region"
+                     aria-labelledby="Nome_s4" tabindex="-1"></div>
+            </div>
+            <!-- Anuncia a mudança de categoria sem repetir todo o painel para leitores de tela. -->
+            <p id="Status_s4" class="s4-somente-leitor" role="status" aria-atomic="true"></p>
+            <noscript><p>Ative o JavaScript para explorar as competências ou <a href="Documentos/curriculo.pdf">consulte o currículo (PDF)</a>.</p></noscript>
+        </section>
+        <!-- 5. FORMAÇÃO ACADÊMICA
+             Edite a formação e a pesquisa pelo Pages CMS.
+             As listas são preenchidas automaticamente, sem novos blocos no HTML.
+             O CSS é restrito à seção 5 para preservar as seções anteriores. -->
+        <section id="sessao5" class="limite" aria-labelledby="Titulo_s5" tabindex="-1">
+            <h2 id="Titulo_s5" class="Titulo_sessao">Formação acadêmica</h2>
+            <p class="s5-introducao">Do suporte em informática ao estudo de controle, robótica e confiabilidade industrial.</p>
+            <div id="Formacoes_s5"></div>
+            <div id="Pesquisa_s5" hidden></div>
+            <div id="Certificacoes_s5" hidden></div>
+            <noscript><p>Consulte a formação no <a href="Documentos/curriculo.pdf">currículo (PDF)</a>.</p></noscript>
+        </section>
+        <!-- 6. CURSOS E CONQUISTAS
+             Cadastre os documentos no painel de cursos e conquistas. O script gera os destaques,
+             o histórico e a janela de visualização. Css/sessao6.css é isolado. -->
+        <section id="sessao6" class="limite" aria-labelledby="Titulo_s6" tabindex="-1">
+            <h2 id="Titulo_s6" class="Titulo_sessao">Cursos e conquistas</h2>
+            <p class="s6-introducao">Treinamentos técnicos, comunicação e participação em atividades científicas.</p>
+            <div id="Destaques_s6" hidden></div>
+            <div id="Historico_s6" hidden>
+                <div class="s6-cabecalho-lista">
+                    <h3>Cursos e outras atividades</h3>
+                    <p id="Contador_s6" role="status"></p>
+                </div>
+                <ul id="Lista_s6" class="s6-lista"></ul>
+                <button id="Mais_s6" class="s6-mais" type="button" aria-controls="Lista_s6" aria-expanded="false" hidden>Ver todas as atividades</button>
+            </div>
+            <noscript><p>Ative o JavaScript para consultar os certificados e declarações.</p></noscript>
+            <!-- Dialog nativo: Escape fecha e o navegador mantém o foco dentro dele. -->
+            <dialog id="Modal_s6" aria-labelledby="ModalTitulo_s6">
+                <div class="s6-modal-topo">
+                    <div><p class="s6-rotulo">Comprovante de atividade</p><h3 id="ModalTitulo_s6"></h3></div>
+                    <button id="Fechar_s6" type="button" class="s6-fechar" aria-label="Fechar documento" autofocus>×</button>
+                </div>
+                <p id="ModalNota_s6" class="s6-modal-nota" hidden></p>
+                <div id="Paginas_s6" class="s6-paginas"></div>
+                <div class="s6-modal-rodape"><a id="Pdf_s6" class="s6-link" target="_blank" rel="noopener noreferrer">Abrir PDF em outra aba ↗</a></div>
+            </dialog>
+        </section>
+    </main>
+    <!-- 7. CONTATO E RODAPÉ
+         Fica fora do conteúdo principal.
+         Os links funcionam mesmo sem JavaScript; rodape.js sincroniza os destinos
+         com a apresentação e atualiza o ano. Css/rodape.css controla o visual. -->
+    <footer id="contato" aria-labelledby="Titulo_rodape" tabindex="-1">
+        <div class="limite rp-conteudo">
+            <!-- Convite final: mensagem principal e ação de contato. -->
+            <div class="rp-convite">
+                <div class="rp-texto">
+                    <p class="rp-rotulo">Contato</p>
+                    <h2 id="Titulo_rodape">Vamos conversar sobre automação?</h2>
+                    <p class="rp-descricao">Entre em contato para falar sobre projetos e oportunidades em confiabilidade industrial e análise de dados.</p>
+                    <a class="rp-botao" data-rp-link="email" href="mailto:matheus.matheuscunha2@outlook.com">
+                        Vamos conversar
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                    </a>
+                </div>
+                <!-- Ilustração decorativa de conexões tecnológicas: SVG local,
+                     sem imagens externas, sem interação e sem custo de download adicional. -->
+                <svg class="rp-ilustracao" viewBox="0 0 260 220" aria-hidden="true" focusable="false">
+                    <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="130" cy="110" r="96" opacity=".13"/>
+                        <circle cx="130" cy="110" r="75" opacity=".19"/>
+                        <path d="M15 110H245M130 9V211" stroke-dasharray="3 7" opacity=".25"/>
+                        <path d="M57 65 130 23 203 65V149L130 191 57 149ZM57 65 130 107 203 65M130 107V191"/>
+                        <path d="M57 107 130 65 203 107M94 44 166 86V170M166 44 94 86V170M57 149 130 107 203 149" opacity=".38"/>
+                        <path d="M27 58H42M34.5 50.5V65.5M216 162H231M223.5 154.5V169.5M215 32H227M221 26V38" opacity=".65"/>
+                        <g fill="#111827" stroke-width="2">
+                            <circle cx="57" cy="65" r="5"/><circle cx="130" cy="23" r="5"/><circle cx="203" cy="65" r="5"/>
+                            <circle cx="57" cy="149" r="5"/><circle cx="130" cy="191" r="5"/><circle cx="203" cy="149" r="5"/>
+                            <circle cx="130" cy="107" r="22"/>
+                        </g>
+                        <path d="m120 107 7 7 13-15" stroke-width="3"/>
+                    </g>
+                </svg>
+            </div>
+            <!-- Identidade e links principais: sem repetir o menu inteiro. -->
+            <div class="rp-informacoes">
+                <div class="rp-identidade">
+                    <a class="rp-marca" href="#inicio" aria-label="Matheus Vinícius, início">MV<span class="rp-ponto">.</span></a>
+                    <p class="rp-nome">Matheus Vinícius</p>
+                    <p class="rp-formacao">Engenharia de Controle e Automação</p>
+                    <p class="rp-local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Uberlândia — MG, Brasil</p>
+                </div>
+                <nav class="rp-links" aria-label="Links de contato">
+                    <h3>Conecte-se comigo</h3>
+                    <a data-rp-link="linkedin" href="https://www.linkedin.com/in/matheus-vin%C3%ADcius-452988183/" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7m0-10v.1M12 17v-7m0 3a3 3 0 0 1 6 0v4"/></svg> LinkedIn <span class="rp-seta" aria-hidden="true">↗</span><span class="rp-sr"> (nova aba)</span>
+                    </a>
+                    <a data-rp-link="github" href="https://github.com/math2803" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.6c3.3-.4 6.7-1.6 6.7-7A5.4 5.4 0 0 0 19 4.7a5 5 0 0 0-.1-3.7S17.6.6 15 2.4a13 13 0 0 0-6 0C6.4.6 5.1 1 5.1 1A5 5 0 0 0 5 4.7a5.4 5.4 0 0 0-1.7 3.7c0 5.4 3.4 6.6 6.7 7A3.5 3.5 0 0 0 9 18v4"/></svg> GitHub <span class="rp-seta" aria-hidden="true">↗</span><span class="rp-sr"> (nova aba)</span>
+                    </a>
+                    <a data-rp-link="email" href="mailto:matheus.matheuscunha2@outlook.com">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> E-mail <span class="rp-seta" aria-hidden="true">↗</span>
+                    </a>
+                    <a data-rp-link="curriculo" href="Documentos/curriculo.pdf" download="Curriculo.pdf">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg> Baixar currículo <span class="rp-seta" aria-hidden="true">↓</span>
+                    </a>
+                </nav>
+            </div>
+            <!-- O ano inicial serve de fallback quando o JavaScript está desativado. -->
+            <div class="rp-final">
+                <p>© <span id="Ano_rodape">2026</span> Matheus Vinícius. Uberlândia — MG, Brasil</p>
+                <a id="Topo_rodape" class="rp-topo" href="#inicio">Voltar ao topo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

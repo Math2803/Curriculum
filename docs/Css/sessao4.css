@@ -1,0 +1,188 @@
+#sessao4 { 
+    background: var(--cor-fundo-secundario); 
+}
+
+#sessao4 {
+    /* PALETA: verde do theme-color do index, tons claros e texto escuro.
+       Edite somente estas variáveis se quiser mudar o tema desta seção. */
+    --s4-verde: #007a55;
+    --s4-verde-escuro: #005d42;
+    --s4-verde-claro: #eaf7f1;
+    --s4-fundo: #f6faf8;
+    --s4-branco: #fff;
+    --s4-texto: #111827;
+    --s4-secundario: #4b5563;
+    --s4-borda: #dce7e1;
+    --s4-raio: 14px;
+    padding-top: clamp(40px, 6vw, 80px);
+    padding-bottom: clamp(40px, 6vw, 80px);
+    /* A margem de rolagem já é definida em cabecalho.css. */
+    color: var(--s4-texto);
+    font-family: inherit; /* Usa a mesma fonte Poppins do restante do site. */
+}
+
+#sessao4 *, #sessao4 *::before, #sessao4 *::after { box-sizing: border-box; }
+#sessao4 .s4-introducao {
+    margin: 8px 0 28px;
+    font-size: clamp(.88rem, 1.2vw, 1.02rem);
+    line-height: 1.7;
+    color: var(--s4-secundario);
+    max-width: 80ch;
+}
+
+/* LAYOUT PRINCIPAL: grade à esquerda e painel ligeiramente mais largo à direita.
+   minmax(0, ...) permite que as colunas encolham sem gerar rolagem horizontal. */
+#sessao4 .s4-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    align-items: stretch;
+    gap: clamp(14px, 2vw, 26px);
+    padding: clamp(12px, 2vw, 24px);
+    background: var(--s4-fundo);
+    border: 1px solid var(--s4-borda);
+    border-radius: 20px;
+}
+/* display:grid não deve sobrepor o atributo hidden durante a inicialização. */
+#sessao4 .s4-layout[hidden] { display: none; }
+#sessao4 .s4-categorias, #sessao4 .s4-painel { min-width: 0; }
+#sessao4 .s4-rotulo {
+    margin: 0 0 12px;
+    color: var(--s4-verde-escuro);
+    font-size: .71rem;
+    font-weight: 600;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    line-height: 1.5;
+}
+
+/* GRADE: dois cartões por linha, com quantas linhas forem necessárias.
+   grid-auto-rows: 1fr mantém os cartões com alturas semelhantes. */
+#sessao4 #Cartoes_s4 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 12px;
+}
+#sessao4 .s4-cartao {
+    appearance: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    min-width: 0;
+    min-height: 132px;
+    padding: clamp(11px, 1.25vw, 17px);
+    border: 1px solid var(--s4-borda);
+    border-radius: var(--s4-raio);
+    background: var(--s4-branco);
+    color: var(--s4-texto);
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+#sessao4 .s4-cartao-topo { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 6px; }
+#sessao4 .s4-cartao-icone, #sessao4 .s4-painel-icone, #sessao4 .s4-projeto-icone {
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    width: 38px;
+    height: 38px;
+    background: var(--s4-verde-claro);
+    color: var(--s4-verde-escuro);
+    border-radius: 10px;
+}
+#sessao4 .s4-icone, #sessao4 .s4-seta {
+    display: block;
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+#sessao4 .s4-seta { width: 17px; height: 17px; color: var(--s4-verde); transition: transform .2s ease; }
+#sessao4 .s4-cartao-titulo { font-weight: 600; font-size: clamp(.83rem, 1.16vw, 1rem); line-height: 1.35; overflow-wrap: anywhere; }
+#sessao4 .s4-cartao-resumo { color: var(--s4-secundario); font-size: .76rem; line-height: 1.55; overflow-wrap: anywhere; }
+
+/* ESTADOS: o JavaScript atualiza aria-pressed; o CSS destaca a seleção.
+   O hover só existe em dispositivos com mouse para evitar efeitos presos no toque. */
+#sessao4 .s4-cartao[aria-pressed="true"] {
+    background: var(--s4-verde-claro);
+    border-color: var(--s4-verde);
+    box-shadow: inset 3px 0 0 var(--s4-verde);
+}
+#sessao4 .s4-cartao[aria-pressed="true"] .s4-cartao-icone { background: var(--s4-verde); color: white; }
+#sessao4 .s4-cartao[aria-pressed="true"] .s4-cartao-titulo { color: var(--s4-verde-escuro); }
+@media (hover: hover) and (pointer: fine) {
+    #sessao4 .s4-cartao:hover { transform: translateY(-2px); border-color: var(--s4-verde); box-shadow: 0 6px 16px #005d4210; }
+    #sessao4 .s4-cartao[aria-pressed="true"]:hover { box-shadow: inset 3px 0 0 var(--s4-verde), 0 6px 16px #005d4210; }
+    #sessao4 .s4-cartao:hover .s4-seta, #sessao4 a.s4-projeto:hover .s4-seta { transform: translateX(3px); }
+}
+#sessao4 .s4-cartao:focus-visible, #sessao4 .s4-projeto:focus-visible, #sessao4 .s4-voltar:focus-visible, #sessao4 .s4-painel:focus-visible { outline: 3px solid var(--s4-verde); outline-offset: 3px; }
+
+/* PAINEL: não tem altura fixa ou rolagem interna. Cresce com o conteúdo,
+   evitando cortar descrições caso sejam acrescentadas novas competências. */
+#sessao4 .s4-painel {
+    padding: clamp(18px, 2.2vw, 30px);
+    background: var(--s4-branco);
+    border: 1px solid var(--s4-borda);
+    border-radius: var(--s4-raio);
+    /* A margem de rolagem já é definida em cabecalho.css. */
+    overflow-wrap: anywhere;
+}
+#sessao4 .s4-conteudo { animation: s4-entrada .23s ease both; }
+@keyframes s4-entrada { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+#sessao4 .s4-painel-cabecalho { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+#sessao4 .s4-painel-icone { width: 49px; height: 49px; }
+#sessao4 .s4-painel-icone .s4-icone { width: 26px; height: 26px; }
+#sessao4 .s4-painel-cabecalho .s4-rotulo { margin: 0 0 3px; }
+#sessao4 .s4-painel-titulo { font-size: clamp(1.14rem, 1.9vw, 1.6rem); line-height: 1.3; font-weight: 700; margin: 0; }
+#sessao4 .s4-descricao { margin: 0 0 20px; color: var(--s4-secundario); font-size: .86rem; line-height: 1.65; }
+#sessao4 .s4-subtitulo { font-size: .8rem; font-weight: 600; color: var(--s4-verde-escuro); margin: 0 0 13px; padding-top: 15px; border-top: 1px solid var(--s4-borda); }
+#sessao4 .s4-conhecimentos { list-style: none; display: grid; gap: 15px; padding: 0; margin: 0; }
+#sessao4 .s4-conhecimentos li { position: relative; padding-left: 16px; }
+#sessao4 .s4-conhecimentos li::before { content: ''; position: absolute; left: 0; top: .48rem; width: 7px; height: 7px; border-radius: 50%; background: var(--s4-verde); }
+#sessao4 .s4-conhecimento-nome { display: block; font-weight: 600; font-size: .9rem; line-height: 1.45; }
+#sessao4 .s4-conhecimento-texto { color: var(--s4-secundario); font-size: .81rem; line-height: 1.6; margin: 4px 0 0; }
+
+/* PROJETOS RELACIONADOS: cada link se comporta como um pequeno cartão. */
+#sessao4 .s4-projetos { margin-top: 22px; }
+#sessao4 .s4-projeto { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 10px; border: 1px solid var(--s4-borda); background: var(--s4-fundo); color: var(--s4-texto); text-decoration: none; transition: border-color .2s ease; }
+#sessao4 .s4-projeto + .s4-projeto { margin-top: 9px; }
+#sessao4 a.s4-projeto:hover { border-color: var(--s4-verde); }
+#sessao4 .s4-projeto-texto { flex: 1; min-width: 0; }
+#sessao4 .s4-projeto strong { display: block; font-size: .82rem; font-weight: 600; line-height: 1.4; }
+#sessao4 .s4-projeto p { margin: 4px 0; font-size: .75rem; color: var(--s4-secundario); line-height: 1.5; }
+#sessao4 .s4-projeto-link { display: block; font-size: .74rem; font-weight: 600; color: var(--s4-verde-escuro); margin-top: 5px; }
+#sessao4 .s4-voltar { display: none; font: inherit; font-size: .8rem; border: 0; background: none; padding: 8px 0; color: var(--s4-verde-escuro); font-weight: 600; cursor: pointer; }
+
+/* Texto de status acessível apenas para tecnologias assistivas. */
+#sessao4 .s4-somente-leitor { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* RESPONSIVIDADE: em telas estreitas, o painel fica abaixo das categorias.
+   A grade permanece com duas colunas; em telas muito pequenas vira uma coluna.
+   Mantenha o limite de 760px igual ao teste do JavaScript para o clique mobile. */
+@media (max-width: 760px) {
+    #sessao4 .s4-layout { grid-template-columns: minmax(0, 1fr); }
+    #sessao4 .s4-cartao { min-height: 112px; }
+    #sessao4 .s4-voltar { display: inline-block; margin-top: 15px; }
+}
+@media (max-width: 360px) {
+    #sessao4 #Cartoes_s4 { grid-template-columns: minmax(0, 1fr); }
+    #sessao4 .s4-cartao { min-height: auto; }
+}
+/* Respeita a preferência do sistema por menos movimento. */
+@media (prefers-reduced-motion: reduce) {
+    #sessao4 .s4-conteudo { animation: none; }
+    #sessao4 .s4-cartao, #sessao4 .s4-seta, #sessao4 .s4-projeto { transition: none; }
+    #sessao4 .s4-cartao:hover { transform: none; }
+}
+
+/* O título e a grade seguem o mesmo recuo das seções vizinhas. */
+#sessao4, #sessao5, #sessao6 { padding-inline: clamp(16px, 3vw, 30px); }
+@media (min-width: 761px) and (max-width: 1030px) {
+    #sessao4 #Cartoes_s4 { grid-template-columns: minmax(0, 1fr); }
+}

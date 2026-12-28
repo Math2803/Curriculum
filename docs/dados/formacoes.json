@@ -1,0 +1,18 @@
+[
+  {
+    "tipo": "Graduação",
+    "curso": "Engenharia de Controle e Automação",
+    "instituicao": "Universidade Federal de Uberlândia — UFU",
+    "sigla": "UFU",
+    "periodo": "2019 – Atual · Em andamento",
+    "descricao": "Automação industrial, sistemas de controle, robótica e engenharia aplicada."
+  },
+  {
+    "tipo": "Ensino técnico",
+    "curso": "Manutenção e Suporte em Informática",
+    "instituicao": "Instituto Federal do Triângulo Mineiro — IFTM",
+    "sigla": "IFTM",
+    "periodo": "2017 – 2019 · Concluído",
+    "descricao": "Hardware, software, manutenção de computadores e suporte tecnológico."
+  }
+]

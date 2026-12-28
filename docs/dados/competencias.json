@@ -1,0 +1,215 @@
+[
+  {
+    "id": "dados",
+    "titulo": "Análise de dados",
+    "icone": "dados",
+    "resumo": [
+      "Power BI",
+      "SQL",
+      "Excel",
+      "Python"
+    ],
+    "descricao": "Transformação de dados de produção em informações para apoiar decisões e acompanhar o desempenho industrial.",
+    "conhecimentos": [
+      {
+        "nome": "Power BI",
+        "descricao": "Desenvolvimento de dashboards, medidas DAX e indicadores de desempenho para acompanhamento da produção."
+      },
+      {
+        "nome": "SQL",
+        "descricao": "Consulta e integração de dados de bancos relacionais para análises e relatórios."
+      },
+      {
+        "nome": "Excel e VBA",
+        "descricao": "Análises avançadas, tratamento de dados e automatização de atividades e relatórios."
+      },
+      {
+        "nome": "Python",
+        "descricao": "Tratamento de dados com Pandas, cálculos de indicadores e visualização de resultados."
+      }
+    ]
+  },
+  {
+    "id": "automacao",
+    "titulo": "Automação industrial",
+    "icone": "automacao",
+    "resumo": [
+      "CLP",
+      "OPC UA",
+      "Modbus",
+      "Elipse"
+    ],
+    "descricao": "Conhecimentos em integração, comunicação e supervisão de sistemas de automação.",
+    "conhecimentos": [
+      {
+        "nome": "CLP",
+        "descricao": "Conhecimentos básicos de programação e lógica de controle de processos."
+      },
+      {
+        "nome": "OPC UA e Modbus",
+        "descricao": "Conhecimentos de comunicação e integração entre dispositivos e sistemas industriais."
+      },
+      {
+        "nome": "Redes industriais",
+        "descricao": "Estudos de Profibus, DeviceNet e AS-i no contexto de automação."
+      },
+      {
+        "nome": "Elipse",
+        "descricao": "Experiência acadêmica com supervisão e visualização de variáveis de processo."
+      }
+    ]
+  },
+  {
+    "id": "desenvolvimento",
+    "titulo": "Desenvolvimento de sistemas",
+    "icone": "codigo",
+    "resumo": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "descricao": "Criação de soluções digitais e interfaces para organizar informações e facilitar atividades.",
+    "conhecimentos": [
+      {
+        "nome": "HTML, CSS e JavaScript",
+        "descricao": "Desenvolvimento de páginas web, interfaces responsivas e interações no navegador."
+      },
+      {
+        "nome": "Python",
+        "descricao": "Desenvolvimento de scripts, ferramentas de análise e aplicações computacionais."
+      },
+      {
+        "nome": "Streamlit e Plotly",
+        "descricao": "Construção de interfaces interativas para apresentação de resultados de análise e simulação."
+      }
+    ]
+  },
+  {
+    "id": "power-platform",
+    "titulo": "Power Platform",
+    "icone": "fluxo",
+    "resumo": [
+      "Power Apps",
+      "Power Automate",
+      "SharePoint"
+    ],
+    "descricao": "Digitalização de processos e automatização de rotinas corporativas.",
+    "conhecimentos": [
+      {
+        "nome": "Power Apps",
+        "descricao": "Criação de aplicativos para cadastro, consulta e edição de informações operacionais."
+      },
+      {
+        "nome": "Power Automate",
+        "descricao": "Automatização de fluxos de trabalho, geração de documentos e integração entre ferramentas."
+      },
+      {
+        "nome": "SharePoint",
+        "descricao": "Organização de dados em listas e bibliotecas, integradas a aplicativos e fluxos."
+      }
+    ]
+  },
+  {
+    "id": "engenharia",
+    "titulo": "Engenharia e produção",
+    "icone": "engenharia",
+    "resumo": [
+      "OEE",
+      "MTBF",
+      "MTTR",
+      "IWS"
+    ],
+    "descricao": "Análise de desempenho e confiabilidade de equipamentos para identificar oportunidades de melhoria.",
+    "conhecimentos": [
+      {
+        "nome": "OEE e indicadores de produção",
+        "descricao": "Acompanhamento da eficiência, do volume produzido e das perdas do processo."
+      },
+      {
+        "nome": "MTBF e MTTR",
+        "descricao": "Análise de frequência de falhas e tempo médio de reparo para avaliação da confiabilidade."
+      },
+      {
+        "nome": "IWS e melhoria contínua",
+        "descricao": "Acompanhamento de rotinas de produção, análise de paradas e apoio à priorização de melhorias."
+      }
+    ]
+  },
+  {
+    "id": "ia-simulacao",
+    "titulo": "IA e simulação",
+    "icone": "ia",
+    "resumo": [
+      "Ollama",
+      "SimPy",
+      "Monte Carlo",
+      "Estatística"
+    ],
+    "descricao": "Modelagem de cenários probabilísticos e integração de inteligência artificial para apoiar a tomada de decisão.",
+    "conhecimentos": [
+      {
+        "nome": "SimPy e Monte Carlo",
+        "descricao": "Simulação de eventos discretos e exploração de cenários probabilísticos de desempenho."
+      },
+      {
+        "nome": "Modelagem estatística",
+        "descricao": "Análise de distribuições, previsão de curto prazo e interpretação de faixas de incerteza."
+      },
+      {
+        "nome": "Ollama e IA local",
+        "descricao": "Integração de modelos de linguagem para interpretação de resultados calculados por aplicações."
+      }
+    ]
+  },
+  {
+    "id": "robotica",
+    "titulo": "Robótica e controle",
+    "icone": "robotica",
+    "resumo": [
+      "Arduino",
+      "MATLAB",
+      "Simulink"
+    ],
+    "descricao": "Desenvolvimento de protótipos e estudo de sistemas de controle e robótica.",
+    "conhecimentos": [
+      {
+        "nome": "Arduino e sistemas embarcados",
+        "descricao": "Programação de microcontroladores e integração de sensores, motores e atuadores."
+      },
+      {
+        "nome": "MATLAB e Simulink",
+        "descricao": "Modelagem e simulação de sistemas dinâmicos e sistemas de controle."
+      },
+      {
+        "nome": "Robótica",
+        "descricao": "Desenvolvimento de protótipos e conhecimentos acadêmicos em cinemática e controle."
+      }
+    ]
+  },
+  {
+    "id": "gestao",
+    "titulo": "Gestão de projetos",
+    "icone": "gestao",
+    "resumo": [
+      "Scrum",
+      "Kanban",
+      "Planejamento"
+    ],
+    "descricao": "Organização de atividades e colaboração em equipes para desenvolvimento de soluções.",
+    "conhecimentos": [
+      {
+        "nome": "Scrum e Kanban",
+        "descricao": "Uso de práticas ágeis para organizar demandas e acompanhar o andamento de projetos."
+      },
+      {
+        "nome": "Coordenação de projetos",
+        "descricao": "Experiência em coordenação de projetos de desenvolvimento de sites e aplicativos em empresa júnior."
+      },
+      {
+        "nome": "Planejamento",
+        "descricao": "Organização de atividades, priorização de demandas e acompanhamento de entregas."
+      }
+    ]
+  }
+]

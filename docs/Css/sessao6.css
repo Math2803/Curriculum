@@ -1,0 +1,71 @@
+/* ==============================================================
+   SEÇÃO 6 — CURSOS E CONQUISTAS
+   Verde do site, superfícies claras e histórico sem cartões.
+   Todas as regras são restritas à seção 6, inclusive as do modal.
+   ============================================================== */
+#sessao6 {
+    --s6-verde: #007a55;
+    --s6-escuro: #005d42;
+    --s6-claro: #edf9f3;
+    --s6-texto: #111827;
+    --s6-suave: #4b5563;
+    --s6-linha: #dce7e1;
+    color: var(--s6-texto);
+    padding-block: clamp(40px, 6vw, 80px);
+    /* A margem de rolagem já é definida em cabecalho.css. */
+}
+#sessao6 *, #sessao6 *::before, #sessao6 *::after { box-sizing: border-box; }
+#sessao6 [hidden] { display: none !important; }
+#sessao6 button, #sessao6 a { font-family: inherit; }
+#sessao6 .s6-introducao { margin: 8px 0 26px; color: var(--s6-suave); line-height: 1.7; }
+/* 1. Destaques: fundo único, divisória central e miniaturas reais. */
+#sessao6 .s6-destaques { background: var(--s6-claro); padding: clamp(20px, 3.5vw, 42px); border-radius: 12px; }
+#sessao6 .s6-rotulo { margin: 0 0 5px; color: var(--s6-escuro); font-size: .72rem; font-weight: 600; letter-spacing: .065em; line-height: 1.5; text-transform: uppercase; }
+#sessao6 .s6-destaques-topo h3, #sessao6 .s6-cabecalho-lista h3 { margin: 0; font-size: clamp(1.2rem, 2.2vw, 1.75rem); line-height: 1.35; }
+#sessao6 .s6-destaques-grade { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); margin-top: 23px; }
+#sessao6 .s6-destaque { display: flex; flex-direction: column; align-items: start; gap: 16px; padding: 8px clamp(14px, 2.8vw, 30px); min-width: 0; }
+#sessao6 .s6-destaque:nth-child(odd) { padding-left: 0; border-right: 1px solid #cce5d8; }
+#sessao6 .s6-destaque:nth-child(even) { padding-right: 0; }
+#sessao6 .s6-destaque:nth-child(n+3) { padding-top: 22px; margin-top: 16px; border-top: 1px solid #cce5d8; }
+#sessao6 .s6-destaque-texto { flex: 1; }
+#sessao6 .s6-destaque h4 { margin: 0 0 7px; font-size: clamp(1.1rem, 1.8vw, 1.45rem); line-height: 1.35; }
+#sessao6 .s6-meta, #sessao6 .s6-descricao { margin: 0; font-size: .86rem; color: var(--s6-suave); line-height: 1.65; overflow-wrap: anywhere; }
+#sessao6 .s6-descricao { margin-top: 7px; }
+#sessao6 .s6-miniatura { width: min(100%, 225px); aspect-ratio: 1.42; object-fit: contain; background: #fff; border: 1px solid #cddfd6; border-radius: 5px; display: block; }
+#sessao6 .s6-link { display: inline-flex; align-items: center; gap: 5px; color: var(--s6-escuro); font-size: .85rem; font-weight: 600; text-decoration: none; line-height: 1.5; }
+#sessao6 .s6-destaque .s6-link { margin-top: 13px; }
+#sessao6 .s6-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+#sessao6 :is(a,button,summary):focus-visible { outline: 2px solid var(--s6-verde); outline-offset: 4px; border-radius: 3px; }
+/* 2. Histórico: linhas abertas, com ano à esquerda e documento à direita. */
+#sessao6 .s6-cabecalho-lista { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; margin: 35px 0 8px; }
+#sessao6 #Contador_s6 { font-size: .8rem; color: var(--s6-suave); margin: 0; }
+#sessao6 .s6-lista { list-style: none; margin: 0; padding: 0; }
+#sessao6 .s6-item { display: grid; grid-template-columns: 65px minmax(0,1fr) auto; gap: 18px; align-items: center; border-bottom: 1px solid var(--s6-linha); padding: 18px 0; }
+#sessao6 .s6-ano { color: var(--s6-verde); font-size: 1.1rem; font-weight: 700; }
+#sessao6 .s6-item h4 { margin: 0 0 3px; font-size: 1rem; font-weight: 600; line-height: 1.45; overflow-wrap: anywhere; }
+#sessao6 .s6-detalhes { margin-top: 5px; font-size: .78rem; color: var(--s6-suave); }
+#sessao6 .s6-detalhes summary { width: fit-content; cursor: pointer; }
+#sessao6 .s6-mais { display: block; margin: 24px auto 0; padding: 11px 22px; border: 1px solid var(--s6-verde); border-radius: 8px; background: transparent; color: var(--s6-escuro); font-size: .9rem; font-weight: 600; cursor: pointer; transition: background .2s ease; }
+#sessao6 .s6-mais:hover { background: var(--s6-claro); }
+/* 3. Modal: imagens de todas as páginas, sem depender do plugin PDF do celular. */
+#sessao6 #Modal_s6 { position: fixed; inset: 0; margin: auto; padding: 0; width: min(880px, calc(100% - 24px)); max-width: none; max-height: min(90vh, 850px); overflow: auto; border: 1px solid var(--s6-linha); border-radius: 12px; color: var(--s6-texto); background: white; box-shadow: 0 18px 60px #11182730; }
+#sessao6 #Modal_s6[open] { display: flex; flex-direction: column; }
+#sessao6 #Modal_s6::backdrop { background: #111827b5; }
+#sessao6 .s6-modal-topo { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 18px 22px; border-bottom: 1px solid var(--s6-linha); }
+#sessao6 .s6-modal-topo h3 { margin: 0; font-size: 1.1rem; line-height: 1.4; }
+#sessao6 .s6-fechar { flex: none; border: 0; background: #edf9f3; color: var(--s6-escuro); width: 40px; height: 40px; border-radius: 8px; cursor: pointer; font-size: 1.6rem; }
+#sessao6 .s6-paginas { overflow: auto; padding: 16px; background: #f3f5f4; min-height: 0; }
+#sessao6 .s6-pagina { display: block; width: 100%; height: auto; margin: 0 auto 14px; box-shadow: 0 1px 5px #11182720; }
+#sessao6 .s6-pagina:last-child { margin-bottom: 0; }
+#sessao6 .s6-modal-nota { padding: 8px 22px; margin: 0; font-size: .8rem; color: var(--s6-suave); }
+#sessao6 .s6-modal-rodape { padding: 16px 22px; border-top: 1px solid var(--s6-linha); }
+/* 4. Telas menores: uma coluna nos destaques; link abaixo do texto. */
+@media (max-width: 680px) {
+    #sessao6 .s6-destaques-grade { grid-template-columns: minmax(0,1fr); }
+    #sessao6 .s6-destaque:nth-child(n) { border-right: 0; padding: 0; margin: 0; }
+    #sessao6 .s6-destaque:nth-child(n+2) { padding-top: 22px; margin-top: 22px; border-top: 1px solid #cce5d8; }
+    #sessao6 .s6-item { grid-template-columns: 45px minmax(0,1fr); gap: 8px 12px; align-items: start; }
+    #sessao6 .s6-item > .s6-link { grid-column: 2; }
+    #sessao6 .s6-ano { font-size: .95rem; }
+}
+@media (prefers-reduced-motion: reduce) { #sessao6 .s6-mais { transition: none; } }

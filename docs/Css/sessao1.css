@@ -1,0 +1,194 @@
+/* 1. APRESENTAÇÃO
+   Duas colunas do mesmo tamanho. minmax(0, 1fr) permite que cada coluna
+   encolha se o conteúdo for maior que o espaço disponível. */
+#sessao1 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 2%;
+    /* A primeira medida serve de reserva para navegadores antigos.
+       svh considera a barra do navegador visível em celulares. */
+    min-height: calc(90vh - var(--altura-menu));
+    min-height: calc(90svh - var(--altura-menu));
+    padding-block: clamp(32px, 5vh, 72px);
+}
+
+#Div_s1 { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 20px; 
+}
+
+#Div_s1 p, #Div_s1 h1 { 
+    margin: 0; 
+}
+
+.formacao {
+    font-size: clamp(.83rem, 1.1vw, 1rem);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--cor-principal);
+}
+
+#Div_s1 h1 {
+    /* clamp define mínimo, tamanho proporcional à tela e máximo.
+       rem respeita o tamanho de texto escolhido no navegador. */
+    font-size: clamp(2.5rem, 4.75vw, 4.5rem);
+    line-height: 1.1;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.Texto_destaque {
+    max-width: 38rem;
+    font-size: clamp(1.125rem, 1.6vw, 1.5rem);
+    line-height: 1.5;
+    color: var(--cor-texto);
+    text-wrap: pretty;
+}
+
+/* 2. GARRA
+   Imagine três folhas sobrepostas. O fundo é a luz verde. A camada
+   intermediária contém pontos. A última é o PNG transparente da garra. */
+#Imagem_s1 {
+    position: relative;
+    background: radial-gradient(ellipse, rgba(16,185,129,.15), transparent 71%);
+}
+
+#Imagem_s1::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* Um ponto de 1px repetido a cada 24px produz a malha. A máscara
+       deixa os pontos desaparecerem gradualmente perto das bordas. */
+    background: radial-gradient(circle, rgba(0,122,85,.19) 1px, transparent 1.35px) center / 24px 24px;
+    -webkit-mask-image: radial-gradient(ellipse, black 18%, transparent 72%);
+    mask-image: radial-gradient(ellipse, black 18%, transparent 72%);
+    pointer-events: none;
+}
+#Imagem_s1 img {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* 3. AÇÕES
+   A regra compartilhada define tamanho e alinhamento. As classes principal
+   e secundario definem a aparência sem depender da ordem dos links. */
+#Btn_mais { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+    margin-top: 15px; 
+}
+
+.botao {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    min-width: 190px;
+    min-height: 55px;
+    padding: 14px 28px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    font-weight: 600;
+    text-align: center;
+}
+.botao svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor; /* A linha do desenho acompanha a cor das letras. */
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.principal {
+    background: var(--cor-principal);
+    color: white;
+    box-shadow: 0 6px 18px rgba(0,122,85,.20);
+}
+.secundario { 
+    border-color: var(--cor-titulo); 
+}
+
+.principal:hover { 
+    background: var(--cor-hover); 
+    box-shadow: 0 10px 25px rgba(0,122,85,.26); 
+}
+
+.secundario:hover { 
+    background: var(--cor-titulo); 
+    color: white; 
+}
+
+/* A seta diagonal indica GitHub. Quando o link começar com #, a seta
+   aponta para baixo porque o visitante vai descer na própria página. */
+.principal:not([href^="#"]) .seta { 
+    transform: rotate(-135deg); 
+}
+
+/* Os ícones têm 25px, mas a região de toque tem pelo menos 44px. */
+#Redes { display: flex; gap: 6px; margin: 4px 0 0 -9px; }
+#Redes a {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    color: var(--cor-texto);
+}
+#Redes svg { width: 25px; height: 25px; fill: currentColor; }
+#Redes a:hover { color: var(--cor-principal); }
+
+/* 4. TELAS MENORES
+   Primeiro economizamos espaço nos botões. Depois empilhamos as colunas
+   e finalmente fazemos cada botão ocupar uma linha inteira. */
+@media (max-width: 1100px) {
+    .botao { min-width: 0; padding-inline: 16px; gap: 8px; }
+    #Btn_mais { gap: 12px; }
+}
+@media (max-width: 920px) {
+    #sessao1 { grid-template-columns: 1fr; min-height: 0; gap: 28px; }
+    #Div_s1 { text-align: center; align-items: center; gap: 16px; }
+    #Div_s1 h1 { font-size: clamp(2rem, 8.8vw, 3.6rem); }
+    #Btn_mais { margin-top: 6px; justify-content: center; width: 100%; }
+    #Redes { margin: 0; }
+    #Imagem_s1 { width: min(100%, 510px); margin-inline: auto; }
+}
+@media (max-width: 480px) {
+    .formacao { font-size: .78rem; letter-spacing: .08em; text-wrap: balance; }
+    .Texto_destaque { font-size: 1.0625rem; }
+    .botao { width: 100%; min-height: 50px; padding-block: 11px; }
+    #Btn_mais { max-width: 350px; }
+}
+
+/* 5. MOVIMENTO
+   backwards mantém cada elemento no início da animação enquanto espera.
+   A garra entra uma vez e permanece apoiada na base. */
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+    #Div_s1 > *, #Imagem_s1 { animation: aparecer .55s ease backwards; }
+    .formacao { animation-delay: .2s; }
+    #nome { animation-delay: .3s; }
+    .Texto_destaque { animation-delay: .4s; }
+    #Btn_mais { animation-delay: .5s; }
+    #Redes { animation-delay: .6s; }
+    #Imagem_s1 { animation-duration: .85s; animation-delay: .2s; }
+    /* Quem chega pelo teclado precisa enxergar o link imediatamente. */
+    #Div_s1 > :focus-within { animation: none; }
+    .botao, #Redes a {
+        transition: transform .2s, color .2s, background-color .2s, box-shadow .2s;
+    }
+    .seta { transition: transform .2s; }
+    .botao:hover, #Redes a:hover { transform: translateY(-3px); }
+    .principal[href^="#"]:hover .seta { transform: translateY(3px); }
+    .botao:active { transform: scale(.97); }
+}
+
+#Imagem_s1 img { object-fit:contain;max-height:620px }
